@@ -1,0 +1,93 @@
+/* File: src/pages/Dashboard.css */
+
+/* Core Styles and Layout */
+.dashboard-root {
+  width: 100vw;
+  height: 100vh;
+  background-color: #0b0c0d; /* Dark base color */
+  position: relative;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  color: #ffffff;
+}
+
+/* Background gradient effect seen in the screenshot */
+.background-glow {
+  position: absolute;
+  top: -100px;
+  right: -50px;
+  width: 600px;
+  height: 400px;
+  background-image: linear-gradient(
+    to bottom right,
+    rgba(255, 107, 74, 0.4),  /* Orange */
+    rgba(141, 58, 255, 0.4),  /* Purple */
+    rgba(27, 199, 154, 0.3)   /* Green */
+  );
+  filter: blur(100px);
+  z-index: 1;
+}
+
+.main-container {
+  display: flex;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 30px;
+  overflow-y: auto;
+}
+
+/* Dashboard Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.grid-main-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.grid-side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Add this to your Dashboard.css or a global style file */
+
+.stock-logo-fallback {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, #ff6b4a, #dc4a2d);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stock-logo-fallback.small {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+
+/* Also, to fix the graph crash, replace your graph <img> with this temporary div */
+.graph-plot-area {
+  height: 250px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #444;
+}

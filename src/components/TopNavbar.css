@@ -1,0 +1,76 @@
+/* File: src/components/TopNavbar.css */
+
+.top-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+.navbar-date-weather {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.icon-weather { color: #f7b11d; }
+
+.navbar-search-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 8px 15px;
+  width: 320px;
+}
+
+.search-icon { color: #7b7e8c; margin-right: 10px; }
+
+.navbar-search input {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 13px;
+  width: 100%;
+}
+
+.navbar-search input::placeholder { color: #7b7e8c; }
+
+.navbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #7b7e8c;
+}
+
+.icon-notification { color: #ffffff; }
+
+.navbar-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 6px 12px;
+  border-radius: 30px;
+}
+
+.profile-img-placeholder {
+  width: 28px;
+  height: 28px;
+  background-color: #7b7e8c; /* Placeholder */
+  border-radius: 50%;
+}
+
+.user-details { font-size: 11px; }
+.user-name { color: #ffffff; font-weight: 500; }
+.user-email { color: #7b7e8c; }

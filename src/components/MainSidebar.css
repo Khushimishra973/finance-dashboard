@@ -1,0 +1,67 @@
+/* File: src/components/MainSidebar.css */
+
+.main-sidebar {
+  width: 70px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-logo {
+  color: #ff6b4a; /* Orange logo */
+  margin-bottom: 40px;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1;
+}
+
+.nav-item,
+.sidebar-footer {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  color: #7b7e8c; /* Muted color */
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+/* Styling for the app logos at the bottom */
+.sidebar-app-logo-wrapper {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.app-logo {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+}
+
+/* Placeholder styles for app logos based on the screenshot */
+.logo_origin { background-color: #ff6b4a; }
+.logo_honeycomb { background-color: #f7b11d; }
+.logo_spotify { background-color: #1ed760; }
+.logo_netflix { background-color: #e50914; }
+.logo_axiom { background-color: #9b51e0; }
+
+.sidebar-footer {
+  margin-top: auto;
+  gap: 10px;
+}

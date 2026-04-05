@@ -1,0 +1,48 @@
+.table-container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+
+.table th {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.table td {
+  font-weight: 500;
+}
+.table-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  padding: 12px;
+  background: #334155;
+  color: #cbd5f5;
+}
+
+.table td {
+  padding: 12px;
+  border-top: 1px solid #334155;
+}
+
+.table tr:hover {
+  background: #334155;
+}
+
+.income {
+  color: #22c55e;
+}
+
+.expense {
+  color: #ef4444;
+}
